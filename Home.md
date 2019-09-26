@@ -19,6 +19,16 @@ Example: Channel 0 and 1 are controlling 20 light toggles while channel 2 is con
 Improvement: Add a small 128x32 OLED display to show mode, channel and digit pressed.
 This will require a small change of pins in moving the "keyboard scanner" pins D1 and D2 to the Tx/Rx pins to free up the I2C pins. After this modification all I/O pins of the Wemos D1 will be in use !!
 
+# Keypad
+At the bottom front of the Keypad are seven connections (ignoring the outer holes).
+Numbering them from one through seben starting on the left we have this connection matrix:
+<table><tr>
+<td>x<th>1<th>3<th>5<tr>
+<th>2<td>2<td>1<td>3<tr>
+<th>4<td>0<td>*<td>#<tr>
+<th>6<td>8<td>7<td>9<tr>
+<th>7<td>5<td>4<td>6<tr>
+</table>
 # Home Assistant
 The keypad is set up as a sensor in HA (using the default 'channel' 0:
 - platform: mqtt<br>
