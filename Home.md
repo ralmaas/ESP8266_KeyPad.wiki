@@ -21,10 +21,10 @@ This will require a small change of pins in moving the "keyboard scanner" pins D
 
 # Home Assistant
 The keypad is set up as a sensor in HA (using the default 'channel' 0:
-`- platform: mqtt`
-  `name: "KeyPad"`
-  `unit_of_measurement: ""`
-  `state_topic: "KEYPAD/C0"`
+- platform: mqtt<br>
+  name: "KeyPad"<br>
+  unit_of_measurement: ""<br>
+  state_topic: "KEYPAD/C0"<br>
 
 ## Usage:
 ### Example 1: Use digit 1 and 2 to turn on/off a light
