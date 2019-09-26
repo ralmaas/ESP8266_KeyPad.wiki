@@ -23,7 +23,7 @@ This will require a small change of pins in moving the "keyboard scanner" pins D
 At the bottom front of the Keypad are seven connections (ignoring the outer holes).
 Numbering them from one through seben starting on the left we have this connection matrix:
 <table><tr>
-<td>x<th>1<th>3<th>5<tr>
+<td>row/column:<th>1<th>3<th>5<tr>
 <th>2<td>2<td>1<td>3<tr>
 <th>4<td>0<td>*<td>#<tr>
 <th>6<td>8<td>7<td>9<tr>
