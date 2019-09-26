@@ -46,29 +46,29 @@ The keypad is set up as a sensor in HA (using the default 'channel' 0:
       entity_id: light.ikea_large_light<br>
 
 ### Example 2: Use one digit to toggle a light
-`- id: Keypad4`
-  `alias: Keypad4`
-  `trigger: `
-    `platform: template`
-    `value_template: "{{states('sensor.keypad') == '4'}}"`
-  `action:`
-    `service_template: >`
-      `{% if is_state('light.ikea_small_light','off') %}`
-        `light.turn_on`
-      `{% else %}`
-        `light.turn_off`
-      `{% endif %}`
-    `entity_id: light.ikea_small_light`
-
-`- id: Keypad4a`
-  `alias: Keypad4a`
-  `trigger: `
-    `platform: template`
-    `value_template: "{{states('sensor.keypad') == '4'}}"`
-  `action:`
-    `service: python_script.set_state`
-    `data_template:`
-      `entity_id: sensor.keypad`
-      `state: 12`
+- id: Keypad4<br>
+  alias: Keypad4<br>
+  trigger:<br>
+    platform: template<br>
+    value_template: "{{states('sensor.keypad') == '4'}}"<br>
+  action:<br>
+    service_template: ><br>
+      {% if is_state('light.ikea_small_light','off') %}<br>
+        light.turn_on<br>
+      {% else %}<br>
+        light.turn_off<br>
+      {% endif %}<br>
+    entity_id: light.ikea_small_light<br>
+<br>
+- id: Keypad4a<br>
+  alias: Keypad4a<br>
+  trigger:<br>
+    platform: template<br>
+    value_template: "{{states('sensor.keypad') == '4'}}"<br>
+  action:<br>
+    service: python_script.set_state<br>
+    data_template:<br>
+      entity_id: sensor.keypad<br>
+      state: 12<br>
 
 Example 2 is using a small script by "rodpyne" (set_state.py). This is required as HA automation will not detect that the same digit is pressed twice in a row. (Have to dive into the documentation to check if possible). But for now I just change the value of the sensor if it has been set to '4'. It's working....
