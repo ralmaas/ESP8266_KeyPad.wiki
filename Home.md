@@ -59,7 +59,7 @@ The keypad is set up as a sensor in HA (using the default 'channel' 0:
         light.turn_off<br>
       {% endif %}<br>
     entity_id: light.ikea_small_light<br>
-<br>
+
 - id: Keypad4a<br>
   alias: Keypad4a<br>
   trigger:<br>
