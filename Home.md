@@ -28,22 +28,22 @@ The keypad is set up as a sensor in HA (using the default 'channel' 0:
 
 ## Usage:
 ### Example 1: Use digit 1 and 2 to turn on/off a light
-`- id: Keypad1<br>`
-  `alias: Keypad1<br>`
-  `trigger:<br>`
-    `platform: template<br>`
-    `value_template: "{{states('sensor.keypad') == '1'}}"<br>`
-  `action:<br>`
-    `- service: light.turn_on<br>`
-      `entity_id: light.ikea_large_light<br>`
-`- id: Keypad2<br>`
-  `alias: Keypad2<br>`
-  `trigger:<br>`
-    `platform: template<br>`
-    `value_template: "{{states('sensor.keypad') == '2'}}"<br>`
-  `action:<br>`
-    `- service: light.turn_off<br>`
-      `entity_id: light.ikea_large_light<br>`
+- id: Keypad1<br>
+  alias: Keypad1<br>
+  trigger:<br>
+    platform: template<br>
+    value_template: "{{states('sensor.keypad') == '1'}}"<br>
+  action:<br>
+    - service: light.turn_on<br>
+      entity_id: light.ikea_large_light<br>
+- id: Keypad2<br>
+  alias: Keypad2<br>
+  trigger:<br>
+    platform: template<br>
+    value_template: "{{states('sensor.keypad') == '2'}}"<br>
+  action:<br>
+    - service: light.turn_off<br>
+      entity_id: light.ikea_large_light<br>
 
 ### Example 2: Use one digit to toggle a light
 - id: Keypad4<br>
