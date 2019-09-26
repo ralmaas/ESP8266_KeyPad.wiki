@@ -36,7 +36,7 @@ This is using the standard libraries for the MQTT (ESP8266WiFi.h and PubSubClien
 
 The keypad is handled using the Keypad library by Mark Stanley and Alexander Brevig (current version: 3.1.1).
 
-[https://playground.arduino.cc/Code/Keypad/](Keypad)
+https://playground.arduino.cc/Code/Keypad/
 
 # Home Assistant
 The keypad is set up as a sensor in HA (using the default 'channel' 0:
