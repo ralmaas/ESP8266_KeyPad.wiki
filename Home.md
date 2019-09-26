@@ -34,7 +34,7 @@ Numbering them from 1 through 7 starting on the left we have this connection mat
 A code sample is attached (D1_MQTT_Keypad.ino). 
 This is using the standard libraries for the MQTT (ESP8266WiFi.h and PubSubClient.h>
 
-The keypad is handled using the Keypad library by Mark Stanley and Alexander Brevig (current version: 3.1.1).
+The keypad is handled using the Keypad library by Mark Stanley and Alexander Brevig (current version: 3.1.1). [https://playground.arduino.cc/Code/Keypad/](Keypad library)
 
 # Home Assistant
 The keypad is set up as a sensor in HA (using the default 'channel' 0:
