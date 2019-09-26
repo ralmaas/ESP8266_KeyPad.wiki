@@ -29,6 +29,7 @@ Numbering them from one through seben starting on the left we have this connecti
 <th>6<td>8<td>7<td>9<tr>
 <th>7<td>5<td>4<td>6<tr>
 </table>
+
 # Home Assistant
 The keypad is set up as a sensor in HA (using the default 'channel' 0:
 - platform: mqtt<br>
