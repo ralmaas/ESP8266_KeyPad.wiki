@@ -20,8 +20,8 @@ Improvement: Add a small 128x32 OLED display to show mode, channel and digit pre
 This will require a small change of pins in moving the "keyboard scanner" pins D1 and D2 to the Tx/Rx pins to free up the I2C pins. After this modification all I/O pins of the Wemos D1 will be in use !!
 
 # Keypad
-At the bottom front of the Keypad are seven connections (ignoring the outer holes).
-Numbering them from one through seben starting on the left we have this connection matrix:
+At the bottom front of the Keypad are 7 connections (ignoring the outer holes).
+Numbering them from 1 through 7 starting on the left we have this connection matrix:
 <table><tr>
 <td>row/column:<th>1<th>3<th>5<tr>
 <th>2<td>2<td>1<td>3<tr>
@@ -29,6 +29,12 @@ Numbering them from one through seben starting on the left we have this connecti
 <th>6<td>8<td>7<td>9<tr>
 <th>7<td>5<td>4<td>6<tr>
 </table>
+
+# Arduino
+A code sample is attached (D1_MQTT_Keypad.ino). 
+This is using the standard libraries for the MQTT (ESP8266WiFi.h and PubSubClient.h>
+
+The keypad is handled using the Keypad library by Mark Stanley and Alexander Brevig (current version: 3.1.1).
 
 # Home Assistant
 The keypad is set up as a sensor in HA (using the default 'channel' 0:
