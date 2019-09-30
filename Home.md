@@ -91,3 +91,8 @@ The keypad is set up as a sensor in HA (using the default 'channel' 0:
       state: 12<br>
 
 Example 2 is using a small script by "rodpyne" (set_state.py). This is required as HA automation will not detect that the same digit is pressed twice in a row. (Have to dive into the documentation to check if possible). But for now I just change the value of the sensor if it has been set to '4'. It's working....
+
+# Update
+![v2](https://github.com/ralmaas/ESP8266_KeyPad/blob/master/pictures/KeyPadv2.png)
+
+Made an updated unit using a small 128x32 OLED and a new 3D-printed box....
