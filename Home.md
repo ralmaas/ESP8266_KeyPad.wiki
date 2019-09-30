@@ -101,4 +101,4 @@ The display will display the character pressed and after a delay of 10 seconds w
 
 In the lower left corner I have added the "channel" to be displayed.
 
-Having MQTT available I found why not display something "the other way around".... The small number in the lower row is the current outside temperature... (currently 6 degree &#176; · &deg;)
+Having MQTT available I found why not display something "the other way around".... The small number in the lower row is the current outside temperature... (currently 6&#176; C)
